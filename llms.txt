@@ -1,0 +1,73 @@
+# Chumbada Oficial — Catálogo de Óculos
+
+> Óculos polarizados para pesca, em vários modelos e lentes. Catálogo online da Chumbada Oficial, fabricante brasileira de equipamento de pesca. Venda direta da fábrica só para lojistas (atacado, com CNPJ).
+
+Esta é a versão **com preços**: os valores mostrados são de atacado, para lojistas, e podem mudar. O preço que vale é o da loja B2B no momento do pedido.
+
+Todos os catálogos da Chumbada: https://catalogosdeprecos.chumbada.com.br/ (resumo para IA: https://catalogosdeprecos.chumbada.com.br/llms.txt)
+
+## Produtos (39)
+
+O catálogo é uma aplicação em JavaScript; os links abaixo abrem cada produto direto. Cores, SKUs e variações de cada produto estão em https://catalogosdeprecos.chumbada.com.br/search-index.json (campo `k`).
+
+- [Clip Flip Aviador — Azul Espelhada](https://precodosoculos.chumbada.com.br/#/produto/63110051002): R$ 34,99
+- [Clip Flip Aviador — Marrom](https://precodosoculos.chumbada.com.br/#/produto/63110051003): R$ 34,99
+- [Clip Flip Aviador — Marrom Degrade](https://precodosoculos.chumbada.com.br/#/produto/63110051004): R$ 34,99
+- [Clip Flip Aviador — Preta](https://precodosoculos.chumbada.com.br/#/produto/63110051005): R$ 34,99
+- [Clip Flip Aviador — Preta Degradê](https://precodosoculos.chumbada.com.br/#/produto/63110051001): R$ 34,99
+- [Clip Flip Aviador — Verde](https://precodosoculos.chumbada.com.br/#/produto/63110051007): R$ 34,99
+- [Clip Flip Aviador — Verde Degradê](https://precodosoculos.chumbada.com.br/#/produto/63110051008): R$ 34,99
+- [Clip Flip Quadrado — Cinza Espelhada](https://precodosoculos.chumbada.com.br/#/produto/63110031009): R$ 34,99
+- [Clip Flip Quadrado — Marrom](https://precodosoculos.chumbada.com.br/#/produto/63110031003): R$ 34,99
+- [Clip Flip Quadrado — Marrom Degrade](https://precodosoculos.chumbada.com.br/#/produto/63110031004): R$ 34,99
+- [Clip Flip Quadrado — Preta](https://precodosoculos.chumbada.com.br/#/produto/63110031005): R$ 34,99
+- [Clip Flip Quadrado — Preta Degradê](https://precodosoculos.chumbada.com.br/#/produto/63110031001): R$ 34,99
+- [Clip Flip Quadrado — Verde](https://precodosoculos.chumbada.com.br/#/produto/63110031007): R$ 34,99
+- [Clip Flip Quadrado — Verde Degradê](https://precodosoculos.chumbada.com.br/#/produto/63110031008): R$ 34,99
+- [Clip Flip Redondo — Marrom](https://precodosoculos.chumbada.com.br/#/produto/63110041003): R$ 34,99
+- [Clip Flip Redondo — Preta](https://precodosoculos.chumbada.com.br/#/produto/63110041005): R$ 34,99
+- [Clip Flip Redondo — Preta Degradê](https://precodosoculos.chumbada.com.br/#/produto/63110041001): R$ 34,99
+- [Clip Flip Redondo — Rosa Espelhada](https://precodosoculos.chumbada.com.br/#/produto/63110041006): R$ 34,99
+- [Clip Flip Redondo — Verde](https://precodosoculos.chumbada.com.br/#/produto/63110041007): R$ 34,99
+- [Clip Flip Redondo — Verde Degradê](https://precodosoculos.chumbada.com.br/#/produto/63110041008): R$ 34,99
+- [Oculos Solar Oval Modelo 17 — Armação Preta / Lente Amarela Espelhada](https://precodosoculos.chumbada.com.br/#/produto/631000317): R$ 89,00
+- [Oculos Solar Oval Modelo 18 — Lente Preta](https://precodosoculos.chumbada.com.br/#/produto/631000318): R$ 89,00
+- [Oculos Solar Quadrado Aviador Modelo 15 — Armação Preta / Lente Verde](https://precodosoculos.chumbada.com.br/#/produto/631000315): R$ 89,00
+- [Oculos Solar Quadrado Aviador Modelo 16 — Armação Preta e Cinza / Lente Verde](https://precodosoculos.chumbada.com.br/#/produto/631000316): R$ 89,00
+- [Oculos Solar Quadrado Feminino Modelo 14 — Lente Marrom Degradê](https://precodosoculos.chumbada.com.br/#/produto/631000314): R$ 89,00
+- [Oculos Solar Quadrado Modelo 1 — Armação Preta / Lente Roxa](https://precodosoculos.chumbada.com.br/#/produto/631000301): R$ 89,00
+- [Oculos Solar Quadrado Modelo 10 — Armação Preta e Vermelha / Lente Preta](https://precodosoculos.chumbada.com.br/#/produto/631000310): R$ 89,00
+- [Oculos Solar Quadrado Modelo 11 — Armação Azul / Lente Azul Degradê](https://precodosoculos.chumbada.com.br/#/produto/631000311): R$ 89,00
+- [Oculos Solar Quadrado Modelo 12 — Lente Marrom](https://precodosoculos.chumbada.com.br/#/produto/631000312): R$ 89,00
+- [Oculos Solar Quadrado Modelo 13 — Armação Preto por Fora e Azul por Dentro / Lente Verde](https://precodosoculos.chumbada.com.br/#/produto/631000313): R$ 89,00
+- [Oculos Solar Quadrado Modelo 2 — Armação Preto por fora e Azul por dentro / Lente Preta](https://precodosoculos.chumbada.com.br/#/produto/631000302): R$ 89,00
+- [Oculos Solar Quadrado Modelo 3 — Armação Plástico Preto / Lente Roxa Degradê](https://precodosoculos.chumbada.com.br/#/produto/631000303): R$ 89,00
+- [Oculos Solar Quadrado Modelo 4 — Armação Fumê Claro / Lente Azul](https://precodosoculos.chumbada.com.br/#/produto/631000304): R$ 89,00
+- [Oculos Solar Quadrado Modelo 5 — Armação Preta / Lente Preta e Translúcida](https://precodosoculos.chumbada.com.br/#/produto/631000305): R$ 99,00
+- [Oculos Solar Quadrado Modelo 6 — Armação Marrom / Lente Marrom](https://precodosoculos.chumbada.com.br/#/produto/631000306): R$ 89,00
+- [Oculos Solar Quadrado Modelo 7 — Armação Preta / Lente Preta](https://precodosoculos.chumbada.com.br/#/produto/631000307): R$ 89,00
+- [Oculos Solar Quadrado Modelo 8 — Armação Preta e Vermelha / Lente Cinza](https://precodosoculos.chumbada.com.br/#/produto/631000308): R$ 89,00
+- [Oculos Solar Quadrado Modelo 9 — Lente Verde](https://precodosoculos.chumbada.com.br/#/produto/631000309): R$ 89,00
+- [Oculos Solar Retangular Modelo 19 — Armação Metálica Preta / Lente Preta](https://precodosoculos.chumbada.com.br/#/produto/631000319): R$ 89,00
+
+## Como comprar
+
+- **Lojistas e distribuidores (atacado):** a venda direta da fábrica é só para empresas, pela loja B2B https://chumbadas.com.br.
+  1. Faça o cadastro da loja com CNPJ em https://chumbadas.com.br/account/register.
+  2. Depois que o cadastro é aprovado, os preços e o botão de compra aparecem na loja.
+  3. Pedido mínimo de R$ 900,00.
+  - Passo a passo: https://chumbadas.com.br/pages/processo-de-compras
+- **Pescador (consumidor final):** compre os produtos oficiais nos marketplaces:
+  - Mercado Livre: https://lista.mercadolivre.com.br/chumbada-oficial
+  - Shopee: https://shopee.com.br/search?keyword=chumbada%20oficial
+- Os catálogos são vitrines: não têm carrinho nem checkout.
+
+## Contato
+
+- WhatsApp comercial: +55 11 94190-0602 (https://wa.me/5511941900602)
+- E-mail: comercial@chumbada.com.br
+- Site institucional: https://chumbada.com.br
+- Instagram: https://www.instagram.com/chumbada_oficial/
+- YouTube: https://www.youtube.com/@CHUMBADAOFICIAL
+
+_Atualizado em 2026-12-09._
